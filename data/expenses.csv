@@ -1,0 +1,201 @@
+Date,Category,Amount,Payment_Method,Description
+2025-02-20,Transport,884,UPI,Expense Item
+2025-01-20,Shopping,3810,Credit Card,Expense Item
+2025-05-24,Shopping,1508,Cash,Expense Item
+2025-05-13,Entertainment,1282,Credit Card,Expense Item
+2025-06-14,Bills,927,Cash,Expense Item
+2025-05-07,Bills,1145,UPI,Expense Item
+2025-04-10,Transport,2500,Debit Card,Expense Item
+2025-01-24,Health,3573,Cash,Expense Item
+2025-02-25,Bills,218,Credit Card,Expense Item
+2025-05-26,Shopping,3851,UPI,Expense Item
+2025-05-12,Health,3476,Debit Card,Expense Item
+2025-04-02,Shopping,404,Credit Card,Expense Item
+2025-05-28,Entertainment,1615,Debit Card,Expense Item
+2025-02-17,Shopping,1698,Cash,Expense Item
+2025-02-07,Entertainment,2780,Credit Card,Expense Item
+2025-06-17,Food,4064,Cash,Expense Item
+2025-01-15,Transport,2843,Cash,Expense Item
+2025-05-26,Bills,4741,Cash,Expense Item
+2025-02-18,Bills,3471,UPI,Expense Item
+2025-05-09,Entertainment,3332,Debit Card,Expense Item
+2025-01-14,Shopping,1294,Credit Card,Expense Item
+2025-03-14,Food,3634,UPI,Expense Item
+2025-02-20,Transport,248,Cash,Expense Item
+2025-03-31,Shopping,620,Debit Card,Expense Item
+2025-02-13,Food,3115,Debit Card,Expense Item
+2025-04-29,Entertainment,1347,Credit Card,Expense Item
+2025-03-17,Entertainment,4012,Debit Card,Expense Item
+2025-02-09,Shopping,1749,Cash,Expense Item
+2025-04-28,Food,1490,Cash,Expense Item
+2025-04-04,Food,2526,UPI,Expense Item
+2025-04-30,Transport,3980,Credit Card,Expense Item
+2025-04-30,Transport,1978,UPI,Expense Item
+2025-02-25,Transport,627,Debit Card,Expense Item
+2025-04-20,Food,3385,UPI,Expense Item
+2025-05-03,Shopping,1482,Debit Card,Expense Item
+2025-06-18,Entertainment,2228,Debit Card,Expense Item
+2025-06-20,Food,3598,Cash,Expense Item
+2025-02-18,Health,2051,Cash,Expense Item
+2025-06-11,Food,3471,Debit Card,Expense Item
+2025-02-11,Food,3300,Cash,Expense Item
+2025-02-07,Entertainment,2815,Debit Card,Expense Item
+2025-05-21,Shopping,845,UPI,Expense Item
+2025-01-20,Food,180,Cash,Expense Item
+2025-03-20,Transport,680,Credit Card,Expense Item
+2025-04-02,Food,2530,UPI,Expense Item
+2025-01-21,Food,2374,UPI,Expense Item
+2025-02-22,Food,3419,Debit Card,Expense Item
+2025-02-08,Health,3967,Cash,Expense Item
+2025-06-09,Health,853,Credit Card,Expense Item
+2025-01-24,Entertainment,2192,UPI,Expense Item
+2025-02-22,Bills,3411,UPI,Expense Item
+2025-04-21,Transport,3047,Credit Card,Expense Item
+2025-05-08,Bills,1485,UPI,Expense Item
+2025-06-07,Health,2693,UPI,Expense Item
+2025-04-25,Food,3470,Debit Card,Expense Item
+2025-06-18,Health,2291,UPI,Expense Item
+2025-01-18,Entertainment,493,UPI,Expense Item
+2025-05-14,Entertainment,188,Debit Card,Expense Item
+2025-02-13,Bills,4316,Debit Card,Expense Item
+2025-06-23,Shopping,3779,Credit Card,Expense Item
+2025-04-28,Transport,4148,Debit Card,Expense Item
+2025-06-25,Bills,4281,Debit Card,Expense Item
+2025-05-08,Shopping,4123,Credit Card,Expense Item
+2025-05-02,Food,2685,UPI,Expense Item
+2025-05-09,Food,329,UPI,Expense Item
+2025-01-05,Food,3883,Debit Card,Expense Item
+2025-01-10,Entertainment,414,UPI,Expense Item
+2025-04-17,Entertainment,3072,Debit Card,Expense Item
+2025-04-06,Transport,1171,Cash,Expense Item
+2025-01-27,Food,3513,Debit Card,Expense Item
+2025-02-12,Health,3551,Credit Card,Expense Item
+2025-01-11,Food,684,UPI,Expense Item
+2025-05-24,Shopping,4621,Credit Card,Expense Item
+2025-03-03,Entertainment,287,Debit Card,Expense Item
+2025-04-29,Transport,3403,Debit Card,Expense Item
+2025-02-07,Transport,2942,Cash,Expense Item
+2025-03-15,Transport,3571,UPI,Expense Item
+2025-03-27,Bills,4227,Cash,Expense Item
+2025-01-01,Transport,2299,UPI,Expense Item
+2025-01-09,Entertainment,2712,Credit Card,Expense Item
+2025-06-12,Health,3169,Credit Card,Expense Item
+2025-02-05,Shopping,3680,Cash,Expense Item
+2025-01-04,Shopping,4882,Debit Card,Expense Item
+2025-06-20,Food,3155,Cash,Expense Item
+2025-04-17,Health,2337,Cash,Expense Item
+2025-04-23,Transport,3702,Debit Card,Expense Item
+2025-03-31,Health,4190,Debit Card,Expense Item
+2025-06-01,Transport,2453,Credit Card,Expense Item
+2025-05-09,Shopping,3522,Credit Card,Expense Item
+2025-03-17,Bills,745,UPI,Expense Item
+2025-03-14,Health,2775,UPI,Expense Item
+2025-02-18,Food,4620,Cash,Expense Item
+2025-05-05,Bills,3631,Debit Card,Expense Item
+2025-01-07,Shopping,2881,Debit Card,Expense Item
+2025-05-30,Shopping,4564,Credit Card,Expense Item
+2025-03-21,Shopping,3402,Credit Card,Expense Item
+2025-04-14,Entertainment,260,Cash,Expense Item
+2025-01-08,Food,1452,UPI,Expense Item
+2025-04-14,Entertainment,2919,Credit Card,Expense Item
+2025-01-16,Health,3100,UPI,Expense Item
+2025-01-04,Shopping,4280,Cash,Expense Item
+2025-05-27,Health,2765,Debit Card,Expense Item
+2025-02-28,Health,3302,Credit Card,Expense Item
+2025-03-06,Bills,4661,UPI,Expense Item
+2025-02-23,Entertainment,988,Debit Card,Expense Item
+2025-03-31,Food,207,Debit Card,Expense Item
+2025-01-07,Shopping,3424,UPI,Expense Item
+2025-01-08,Shopping,1146,Debit Card,Expense Item
+2025-03-27,Transport,1706,Cash,Expense Item
+2025-01-31,Transport,653,Debit Card,Expense Item
+2025-03-16,Health,3946,UPI,Expense Item
+2025-04-04,Food,880,Cash,Expense Item
+2025-01-07,Entertainment,879,UPI,Expense Item
+2025-04-03,Bills,863,Credit Card,Expense Item
+2025-03-11,Transport,2457,Debit Card,Expense Item
+2025-05-22,Health,4081,Credit Card,Expense Item
+2025-03-23,Transport,3928,UPI,Expense Item
+2025-04-15,Health,2220,Debit Card,Expense Item
+2025-06-04,Bills,3679,Cash,Expense Item
+2025-06-04,Food,2917,Credit Card,Expense Item
+2025-01-11,Food,1395,UPI,Expense Item
+2025-06-22,Bills,2896,Cash,Expense Item
+2025-03-16,Entertainment,3529,Cash,Expense Item
+2025-04-20,Food,4896,Debit Card,Expense Item
+2025-01-22,Health,2949,Debit Card,Expense Item
+2025-06-09,Transport,3298,UPI,Expense Item
+2025-06-23,Transport,2682,Credit Card,Expense Item
+2025-01-18,Entertainment,4061,Credit Card,Expense Item
+2025-01-24,Food,4820,Credit Card,Expense Item
+2025-03-01,Transport,2012,Debit Card,Expense Item
+2025-03-10,Transport,3961,UPI,Expense Item
+2025-05-19,Entertainment,4913,Cash,Expense Item
+2025-06-22,Food,1518,UPI,Expense Item
+2025-03-28,Food,2347,Debit Card,Expense Item
+2025-03-12,Entertainment,2915,Credit Card,Expense Item
+2025-01-09,Bills,2295,UPI,Expense Item
+2025-06-07,Transport,4608,UPI,Expense Item
+2025-03-06,Transport,2388,Debit Card,Expense Item
+2025-06-11,Transport,3057,UPI,Expense Item
+2025-06-13,Entertainment,2666,UPI,Expense Item
+2025-03-13,Entertainment,4191,Credit Card,Expense Item
+2025-05-07,Transport,3950,UPI,Expense Item
+2025-03-21,Entertainment,166,Credit Card,Expense Item
+2025-02-19,Health,596,Credit Card,Expense Item
+2025-01-22,Transport,143,UPI,Expense Item
+2025-01-12,Transport,3326,Debit Card,Expense Item
+2025-04-12,Entertainment,3269,UPI,Expense Item
+2025-06-07,Shopping,3154,Debit Card,Expense Item
+2025-01-16,Food,873,UPI,Expense Item
+2025-04-01,Entertainment,1666,Cash,Expense Item
+2025-05-22,Health,4761,Cash,Expense Item
+2025-05-26,Shopping,1281,Credit Card,Expense Item
+2025-05-14,Transport,4184,Cash,Expense Item
+2025-03-26,Entertainment,4983,Debit Card,Expense Item
+2025-03-30,Shopping,1076,Debit Card,Expense Item
+2025-03-24,Transport,3493,Cash,Expense Item
+2025-03-27,Entertainment,645,Debit Card,Expense Item
+2025-06-18,Shopping,769,Cash,Expense Item
+2025-01-21,Transport,1014,UPI,Expense Item
+2025-05-02,Shopping,668,UPI,Expense Item
+2025-02-14,Bills,4315,Debit Card,Expense Item
+2025-05-08,Shopping,748,Debit Card,Expense Item
+2025-04-07,Transport,1167,Credit Card,Expense Item
+2025-02-08,Transport,4036,UPI,Expense Item
+2025-01-15,Transport,907,Credit Card,Expense Item
+2025-05-10,Entertainment,425,Credit Card,Expense Item
+2025-06-14,Transport,1182,Debit Card,Expense Item
+2025-01-30,Entertainment,2588,UPI,Expense Item
+2025-03-21,Shopping,1556,Debit Card,Expense Item
+2025-01-03,Entertainment,3258,UPI,Expense Item
+2025-01-23,Entertainment,1146,Cash,Expense Item
+2025-01-24,Food,4257,UPI,Expense Item
+2025-04-22,Transport,4531,Cash,Expense Item
+2025-05-05,Health,3759,Credit Card,Expense Item
+2025-03-14,Entertainment,3275,Credit Card,Expense Item
+2025-04-03,Entertainment,2016,Credit Card,Expense Item
+2025-06-08,Health,1481,Cash,Expense Item
+2025-04-04,Food,879,Credit Card,Expense Item
+2025-03-04,Entertainment,1469,Debit Card,Expense Item
+2025-05-27,Food,4126,Credit Card,Expense Item
+2025-03-05,Food,3127,Credit Card,Expense Item
+2025-03-04,Transport,3186,Debit Card,Expense Item
+2025-05-05,Transport,1864,UPI,Expense Item
+2025-04-21,Entertainment,3715,Cash,Expense Item
+2025-06-16,Shopping,3201,Credit Card,Expense Item
+2025-06-25,Shopping,4394,Cash,Expense Item
+2025-04-12,Food,236,Credit Card,Expense Item
+2025-01-24,Food,2910,Debit Card,Expense Item
+2025-05-09,Shopping,2244,Cash,Expense Item
+2025-02-17,Entertainment,4375,Credit Card,Expense Item
+2025-06-09,Food,4544,Cash,Expense Item
+2025-06-04,Food,1881,Debit Card,Expense Item
+2025-03-02,Bills,2139,UPI,Expense Item
+2025-04-12,Transport,183,Cash,Expense Item
+2025-01-13,Health,3415,Credit Card,Expense Item
+2025-01-12,Transport,2872,Credit Card,Expense Item
+2025-04-09,Health,1287,UPI,Expense Item
+2025-05-18,Food,560,Cash,Expense Item
+2025-02-12,Bills,2155,Debit Card,Expense Item
+2025-03-24,Health,1792,Credit Card,Expense Item
